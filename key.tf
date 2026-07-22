@@ -1,0 +1,5 @@
+# resource "aws_key_pair" "bunny-key" {
+#     key_name = "bunny-key"
+#     public_key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDA6uUqNvR0UsdUxxexa3xDCRe2OEmxC80b+K3cIS5jj6juMlYeaFEmamK10ikPg5oxPPvNKSdIHHHHOJ2IL6k3wie/BffrEEvCKJZLE4IDuQzJpflwyd1yBUgprDjS6Y7b3JmfvUisErCVCF8rVO6/2JGuOzmXBVOFRc0SzQ+NfzJzF69nAMn10eXJyfR0N/dyD1c+UivQvzKL8pSBNAd4V39Bf81LKp5DD5fDijiVGmck+rzCFRGKDJLvxHK18rfeizD6TIOQv2+97DV2SsDmwGY22Pvk0PtsboQmCoXQWr4jqa0Um1Mo9FhfEWxY+LeYjD+BOS7irXToKUH87L7MsIMfiXrIF/HyCmidKcrYzmWFc627c7t9Xhq0bvDqaF3Jr5CM5Pr52lM9j3nnaQPnywUTN8IyXAI3UqFRtfm2QdPVHSynEeSUDz95nrxTHx0KCIOlmw137cRg5ILwZ/1L9fWQFxqvzHLpcB4GahAQ/DftVz2loOBuNpv0qpPAyGE= saikr@MrCoder"
+
+# }
